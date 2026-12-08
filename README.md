@@ -583,4 +583,22 @@ GitHub: https://github.com/Chiiradeep
 Built to transform customer data into meaningful
 retention intelligence.
 
+## Live Demo
+
+[![Launch RetainIQ AI](https://img.shields.io/badge/Launch-RetainIQ_AI-A38B60?style=for-the-badge)](https://retain-iq-ai-two.vercel.app/)
+
+- Live Application: https://retain-iq-ai-two.vercel.app/
+- Backend API: https://retainiq-ai-bqa2.onrender.com
+- API Documentation: https://retainiq-ai-bqa2.onrender.com/docs
+
+### Deployment
+
+- Frontend: Vercel
+- Backend: Render
+- Version Control: GitHub
+
+Note: The backend uses free cloud hosting.
+The initial request may take longer after inactivity.
+Use synthetic or anonymized customer datasets only.
+
 </div>
